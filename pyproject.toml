@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "dualshock"
+version = "0.1.0"
+description = "Live DualSense (PS5) controller visualization dashboard"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "dualsense-controller>=0.3.1",
+    "PySide6>=6.6",
+    "pyqtgraph>=0.13",
+    "numpy>=1.24",
+]
+
+[project.scripts]
+dualshock = "dualshock.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
