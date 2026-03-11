@@ -68,7 +68,7 @@ class LightbarPickerWidget(QWidget):
         layout.addLayout(preset_row)
 
         # Rainbow animation button
-        self._rainbow_btn = QPushButton("🌈 Rainbow")
+        self._rainbow_btn = QPushButton("Rainbow")
         self._rainbow_btn.setFixedHeight(28)
         self._rainbow_btn.setCheckable(True)
         self._rainbow_btn.clicked.connect(self._toggle_rainbow)
@@ -91,7 +91,7 @@ class LightbarPickerWidget(QWidget):
             self._pick_btn.setEnabled(False)
             self._rainbow_timer.start()
         else:
-            self._rainbow_btn.setText("🌈 Rainbow")
+            self._rainbow_btn.setText("Rainbow")
             self._pick_btn.setEnabled(True)
             self._rainbow_timer.stop()
 
